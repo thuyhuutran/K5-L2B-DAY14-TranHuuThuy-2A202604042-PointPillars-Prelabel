@@ -1,9 +1,9 @@
-# Báo cáo Day 14 — <Họ và tên> — <MSSV>
+# Báo cáo Day 14 — Trần Hữu Thủy — 2A202604042
 
 > Sao chép file này thành `report/individual/<MSSV>_<HoTen>.md` (không dấu), ví dụ `2A20260000_NguyenVanAn.md`.
 
-- Mã học viên dùng với `--student`: `<ID>`
-- `seed_tag` trong `frames_A.txt`: `<...>`
+- Mã học viên dùng với `--student`: `2A202604042`
+- `seed_tag` trong `frames_A.txt`: `82ac3100fd`
 
 ## 1. Dự đoán trước sweep (bước 5b)
 
